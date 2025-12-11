@@ -1,0 +1,70 @@
+@import url("https://use.typekit.net/lqt1ozm.css");
+
+p{
+    font-family: "brother-1816", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: #EFEFEF;
+}
+
+h1{
+      font-family: "zuume", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    color: #EFEFEF;
+    font-size: 90px;
+    letter-spacing: 4px;
+}
+
+h2{
+    font-family: "zuume", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    color: rgb(82, 195, 196);
+    font-size: 100px;
+    letter-spacing: 4px;
+}
+
+a, label{
+    font-family: "brother-1816", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+h3{
+    font-family: "brother-1816", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+}
+
+.card-info h3{
+    font-family: "brother-1816", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 25px;
+    color: #EFEFEF;
+    margin-bottom: 5px;
+}
+
+.card-info p{
+    font-family: "brother-1816", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: #EFEFEF;
+}
+
+.wrapper-description li{
+    font-family: "brother-1816", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    color: #EFEFEF;
+}
+
+.button-1, .button-2{
+    font-family: "brother-1816", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 18px;
+}
